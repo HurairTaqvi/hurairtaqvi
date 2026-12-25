@@ -31,20 +31,24 @@
 
 # 🚀 About Me
 
-I'm a **Software Engineer**, **Software Quality Assurance Engineer (SQA)**, **Software Development Engineer in Test (SDET)**, and **Product Management professional** with **5+ years of experience** building scalable, high-quality software products.
+Hi Readers 👋🏻  I'm an engineer and ecosystem builder working where software engineering, quality, and AI meet.
 
-I've contributed to **60+ Web Applications**, **20+ Mobile Applications**, and **15+ Software Products** across **14+ industries**, including **FinTech, HealthTech, SaaS, Ride-Hailing, E-commerce, Enterprise Solutions, FoodTech, CRM, HR Systems, and LegalTech**.
+Over 5+ years across FinTech, HealthTech, SaaS, Ride-Hailing, and E-commerce, I've helped shape 90+ digital platforms in 14+ industries, from a ride-hailing app with 50K+ downloads to a fintech system powering 2,000+ ATMs across North America.
 
-My experience spans the complete software lifecycle, from **product discovery, requirement analysis, software engineering, quality assurance, test automation, and release management** to delivering products that solve real business problems.
+I treat engineering and quality as one discipline. I call it Applied Systems Quality: full-stack craft, a QA mindset, and product-level thinking working together from requirements to release.
 
-I've worked on products supporting:
+⚡ AI automation is where I multiply the impact. I design AI-driven workflows across development, implementation, and QA, from user authentication to e-commerce checkout flows, cutting repetitive manual testing effort by more than half. The result is shorter release cycles, higher reliability, and teams that spend their time on decisions instead of repetition.
 
-- 🌍 **110+ Countries**
-- 🚖 **50K+ Driver Registrations**
-- 🏧 **2,000+ ATM Network**
-- 🌎 Clients across **US, UK, Canada, Australia, Europe & Middle East**
+🔹 Build: full-stack development with modern web technologies
+🔹 Automate: AI-powered QA and delivery pipelines that remove repetitive manual work
+🔹 Lead: partnering with engineers, product owners, and designers to shape what gets built
+🔹 Explore: AI systems and workflows for smart-city ecosystems (still learning, still building)
 
-I enjoy collaborating with engineers, product managers, designers, and business stakeholders to build software that is reliable, scalable, and user-focused.
+Beyond the code, I teach, mentor, and speak at hackathons and workshops. I train school students in robotics and coding with Python and C++, including IGCSE learners, and I deliver corporate training for junior professionals. I'm an active contributor to tech communities, and I love helping juniors grow while continuing to learn from the seniors and leaders who inspire me. 🤝
+
+💡 My goal is to build connected, intelligent products people can rely on, one release at a time.
+
+I'm always open to connecting with technologists, founders, recruiters, and industry leaders worldwide. Let's build something that lasts.
 
 ---
 
